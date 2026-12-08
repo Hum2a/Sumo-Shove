@@ -1,5 +1,9 @@
 # Sumo Shove — Cursor Prompt Playbook
 
+This file is the original ordered prompt kit, kept so the build history stays in the repo. The game in this tree has moved past these prompts (main menu, charge shoves, stages, persisted settings). Treat the prompts as a record of how the first version was built, and read [architecture](architecture.md) for how the code works now.
+
+Setup for using the kit with Cursor is in [cursor-prompt-kit.md](cursor-prompt-kit.md).
+
 > **This repo:** `player_id` is readonly in current GameMaker runtimes. The implementation uses **`sumo_slot`** (1 or 2) and `global.sumo_player_id_counter` from `obj_platform` / `obj_player` Create. When a prompt below says `player_id`, use `sumo_slot` in code.
 
 Use these prompts in order. Each one builds on the last.

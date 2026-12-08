@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a change to play, feel, or the project itself.
+title: "[Feature] "
+labels: []
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Who is stuck, and what are they trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+    validations:
+      required: false
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Gameplay or feel
+        - Menu, settings, or stages
+        - Audio or art
+        - Documentation
+        - Tooling or export
+    validations:
+      required: true
