@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in Sumo Shove behaves differently from the rules or the menu.
+title: "[Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to write this down. A short repro is more useful than a long theory.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected, and what the game did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the project in GameMaker and press F5
+        2. Start a match on Classic Ring
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Where you ran it
+      description: GameMaker IDE version and target (Windows, Opera GX / HTML5, or another export).
+      placeholder: GameMaker 2024.14, Windows VM
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Menu or settings
+        - Movement or shove
+        - Scoring, rounds, or double KO
+        - Audio or visuals
+        - Export or GX.games
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, the stage, or fighter-stat values if they matter. Do not paste save files that contain anything private.
+    validations:
+      required: false
